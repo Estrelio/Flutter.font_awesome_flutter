@@ -10,3 +10,5 @@ packages
 pubspec.lock
 .flutter-plugins
 local.properties
+/lib/fonts/icon-families.json
+/lib/fonts/icons.json
